@@ -15,20 +15,20 @@
 			p {
 				margin: 8px;
 			}
+			/* BANDASTATION EDIT START - Show the full wiki page without cropping its header or sidebar. */
 			iframe {
 				border: 0;
-				margin-left: -177px;
-				margin-top: -80px;
-				width: calc(100% + 177px);
-				height: calc(100% + 80px);
+				width: 100%;
+				height: 100vh;
 				display: none;
 			}
 			body.loaded p {
 				display: none;
 			}
 			body.loaded iframe {
-				display: inline;
+				display: block;
 			}
+			/* BANDASTATION EDIT END - Wiki manuals */
 		</style>
 	</head>
 	<body>
